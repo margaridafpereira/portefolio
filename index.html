@@ -822,20 +822,16 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
     <h1>Margarida Pereira</h1>
 
     <div class="nameplate">
-      <p class="role-line">Software Engineer &middot; Porto, Portugal</p>
+      <p class="role-line">Full-Stack Software Engineer &middot; Porto, Portugal</p>
     </div>
 
     <p class="lede">Curiosity is what moves me: going deeper than the problem strictly requires, learning until it makes sense, then solving it properly. I always want to know more, and the only engineer I measure myself against is the one I was six months ago.</p>
 
     <div class="intro">
       <div class="intro-body">
-        <p>I hold a master’s degree in <strong>biomedical engineering</strong> and began my career in health research, but I have never seen expertise in a single domain as a destination. For me, engineering is transferable; the context changes, but the challenge of understanding problems and building solutions remains the same. What motivates me is not the domain itself, but the opportunity to learn, adapt and apply engineering principles to new challenges. Moving from healthcare into banking was a reflection of that mindset: an unfamiliar sector, technically demanding and full of complexity, and one that has been rewarding from both a professional and a personal growth perspective.</p>
+        <p>I hold a master’s degree in <strong>biomedical engineering</strong> and began my career in health research, training deep learning models on cardiac CT. I then moved into banking on purpose: an unfamiliar sector, technically demanding, where I learned to design, build and run <strong>production systems</strong> end to end, from APIs and event-driven integrations to front ends, mobile apps and the observability around them.</p>
 
-        <p>I am particularly drawn to projects that initially seem difficult or even impossible. The challenges that force me to rethink assumptions, learn new technologies and push beyond my comfort zone are the ones I find most rewarding. I enjoy building solutions that create tangible value while continuously expanding my own skills and perspective.</p>
-
-        <p>Throughout my career, this mindset has led me to work across a wide range of disciplines. In healthcare, I was involved in <strong>deep learning research</strong>, medical imaging and ETL processes for large-scale data analysis. In banking, I have worked on process automation, internal platforms and business-critical applications: designing, developing and operating <strong>production APIs</strong>, implementing monitoring and observability practices, and working across the full development lifecycle, including front-end development, UI/UX design and mobile applications.</p>
-
-        <p>Whether supporting internal teams, modernising critical platforms, or contributing to the <strong>launch of new products</strong> as part of large-scale transformation programmes aimed at competing in an increasingly digital banking landscape, I have always been motivated by the opportunity to solve complex problems, continuously learn and create meaningful value.</p>
+        <p>I am drawn to problems that look difficult at first, the ones that make me rethink assumptions and learn something new. Now I want to bring that production engineering back to <strong>health</strong>, and my personal projects are where I already do it: a clinical conversation assistant, a medical device companion app and a live forecast of emergency department demand.</p>
       </div>
     </div>
 
@@ -959,7 +955,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
         <span class="status">Live to customers</span>
         <dl class="ledger">
           <div><dt>New product launched</dt><dd>1</dd></div>
-          <div><dt>Accounts migrated</dt><dd>&gt;1M</dd></div>
+          <div><dt>Accounts being migrated</dt><dd>&gt;1M</dd></div>
           <div><dt>Internal teams integrated</dt><dd>14</dd></div>
           <div><dt>External partners</dt><dd>3+</dd></div>
         </dl>
@@ -980,7 +976,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
           <li><strong>Built a plugin runtime, so commercial rules ship without a release.</strong> Rules arrive as a DLL uploaded at runtime, loaded in isolation and swapped without touching the platform underneath.</li>
           <li><strong>Made it event-driven in both directions</strong>: consumers declared per plugin, and the outbound event that carries a customer’s entitlements to the rest of the bank.</li>
           <li><strong>Wrote the rules engine itself</strong>: eligibility, account types, plan grades and downgrade windows, partner offers on their own schedules, and the reconciliation that keeps a subscription true as the account changes underneath it.</li>
-          <li><strong>Built the account API and the back-office console</strong>, then migrated a base in the order of a million accounts onto the new plans. It shipped on the date it was promised.</li>
+          <li><strong>Built the account API and the back-office console</strong>, then started migrating a base of over a million existing accounts onto the new plans. It shipped on the date it was promised.</li>
           <li><strong>Ran the integration across fourteen teams</strong>: agreeing each contract, sequencing who had to be ready before whom, and writing the guide and template they build against.</li>
         </ul>
 
@@ -1021,9 +1017,10 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
         <p class="period">November 2025 – May 2026</p>
         <h3>Corporate banking platform</h3>
         <p class="role">Full-stack · BFF architecture · Flutter · Core banking</p>
-        <span class="status">20 clients live</span>
+        <span class="status">Live for all corporate clients</span>
         <dl class="ledger">
-          <div><dt>Corporate clients in production</dt><dd>20</dd></div>
+          <div><dt>Corporate clients in the pilot</dt><dd>20</dd></div>
+          <div><dt>Corporate clients today</dt><dd>All</dd></div>
           <div><dt>Banking domains integrated</dt><dd>6</dd></div>
           <div><dt>Environments automated</dt><dd>3</dd></div>
           <div><dt>Legacy platforms retired</dt><dd>1</dd></div>
@@ -1032,13 +1029,13 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
       </div>
 
       <div class="body">
-        <p class="lead">A legacy low-code corporate platform replaced by a new Flutter application with a .NET integration layer built from nothing, in the hands of twenty corporate clients in six months.</p>
+        <p class="lead">A legacy low-code corporate platform replaced by a new Flutter application with a .NET integration layer built from nothing, piloted with twenty corporate clients in six months and now live for all of the bank’s corporate clients.</p>
 
         <h4>What I did</h4>
         <ul class="did">
           <li><strong>Architected and built the BFF from zero</strong>: the single boundary between the app and the bank’s core systems, with contracts shaped for the screen rather than for the legacy service behind it.</li>
           <li><strong>Made six banking domains usable</strong> — accounts, history, authorisations, transfers, payments, documents — consuming legacy core services and moving validation, retries and error translation into one layer.</li>
-          <li><strong>Built the mobile application on top of it</strong>, routed all its data access through the BFF, automated deployment across three environments, and supported the first twenty corporate clients through go-live.</li>
+          <li><strong>Built the web and mobile application on top of it</strong>, routed all its data access through the BFF, automated deployment across three environments, and supported the first twenty corporate clients through go-live, ahead of the rollout to every corporate client.</li>
         </ul>
 
         <p class="stack"><em>Stack</em>.NET · BFF pattern · Flutter (MobX, MVVM) · SOAP / XML · OAuth 2.0 + OIDC · API gateway · MongoDB · OpenTelemetry · push notifications · feature flags · GitLab CI/CD</p>
