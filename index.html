@@ -1172,7 +1172,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
       <div class="rail">
         <div class="org"><span class="tag">Personal project</span></div>
         <h3>Clinical conversation assistant</h3>
-        <p class="role">Side project · Flutter Web · Natural language processing · LLMs · Speech recognition · Clinical decision support</p>
+        <p class="role">Side project · Flutter Web · Natural language processing · LLMs · Voice AI · Clinical decision support</p>
         <span class="status">Live web demo</span>
         <a class="live-link" href="https://margaridafpereira.github.io/symptombridge/">Open the demo &#8599;</a>
         <p class="access-note">In Portuguese or English, with fictional cases only. The clinician area asks for a code, shown on the sign-in page.</p>
@@ -1189,8 +1189,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
 
         <h4>What it does</h4>
         <ul class="did">
-          <li><strong>Before the visit</strong>: the patient answers by voice or by typing, and the app asks the safety questions first (chest pain that spreads to the arm, a sudden headache). If something is urgent, the patient is told what to do, never what it might be.</li>
-          <li><strong>During the visit</strong>: it listens to the conversation, tells clinician from patient, and updates a panel the clinician can follow live. Tapping a suggested question adds it to the conversation.</li>
+          <li><strong>Before the visit</strong>: the app reads each question aloud and listens for the answer, so the interview can be done hands-free, or by tapping and typing. It asks the safety questions first (chest pain that spreads to the arm, a sudden headache) and skips what does not apply, such as pregnancy for a man. If something is urgent, the patient is told what to do, never what it might be.</li>
+          <li><strong>During the visit</strong>: it listens to the conversation and updates a panel the clinician can follow live, or records it and has ElevenLabs Scribe split it into clinician and patient. Tapping a suggested question adds it to the conversation.</li>
           <li><strong>Only for clinicians</strong>: hypotheses and red flags sit behind a sign-in. The patient side never shows them.</li>
         </ul>
 
@@ -1199,11 +1199,12 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; 
           <li><strong>A rules engine I can explain</strong>: a Portuguese and an English lexicon coded in SNOMED CT, negation and question-and-answer handling (&#8220;Tem febre?&#8221; &#8220;N&#227;o.&#8221;), 14 red-flag rules and a differential that ranks conditions only when their key findings are present.</li>
           <li><strong>A language model where rules fall short</strong>: Gemini, behind a Cloudflare Worker that keeps the key secret, reads colloquial Portuguese, indirect statements and speech-recognition errors. It can add findings but never remove one the rules found; every quote it returns is checked against the transcript, and history that belongs to someone else is dropped.</li>
           <li><strong>Measured, not guessed</strong>: 20 fictional cases, plus 10 written to break the engine (a father&#8217;s heart attack, a stroke described by a relative, &#8220;era melhor n&#227;o estar c&#225;&#8221;). Rules alone get all 20 right but catch none of the 4 red flags in the hard set, and that gap is why the model layer exists. A further 14 cases check the English lexicon.</li>
+          <li><strong>Voice with ElevenLabs, through the same Worker</strong>: natural speech for the app&#8217;s own questions, from an allowlist generated from the code and cached so each sentence is paid for once; Scribe transcription with speaker separation; and a voice intake agent on ElevenAgents whose next question comes from the rules engine as a client tool, so an emergency message is decided by tested rules, never improvised by the model.</li>
           <li><strong>Two languages, one engine</strong>: each language has its own lexicon and grammar (negation, yes-or-no answers, age, duration), while the red flags and the clinical knowledge are shared. The interface, the guided questions and the speech recognition follow the language chosen.</li>
-          <li><strong>Free to run</strong>: speech recognition in the browser, the free Gemini tier and a static site on GitHub Pages, deployed by GitHub Actions.</li>
+          <li><strong>Free to run</strong>: speech recognition in the browser, the free Gemini and ElevenLabs tiers and a static site on GitHub Pages, deployed by GitHub Actions.</li>
         </ul>
 
-        <p class="stack"><em>Stack</em>Flutter · Dart · Flutter Web · Web Speech API · internationalisation (PT / EN) · Gemini API · structured JSON output · Cloudflare Workers · JavaScript · SNOMED CT · rule-based NLP · LLM evaluation · flutter_test · GitHub Actions · GitHub Pages</p>
+        <p class="stack"><em>Stack</em>Flutter · Dart · Flutter Web · Web Speech API · internationalisation (PT / EN) · Gemini API · structured JSON output · ElevenLabs (text to speech, Scribe, ElevenAgents) · Cloudflare Workers · JavaScript · SNOMED CT · rule-based NLP · LLM evaluation · flutter_test · GitHub Actions · GitHub Pages</p>
       </div>
     </article>
   </section>
